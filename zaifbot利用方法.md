@@ -4,7 +4,7 @@
 $ pip install zaifbot
 ```
 
-データベースの初期化
+#### データベースの初期化
 ```shell
 $ init_database
 ```
