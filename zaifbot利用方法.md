@@ -3,6 +3,12 @@
 ```shell
 $ pip install zaifbot
 ```
+
+データベースの初期化
+```shell
+$ init_database
+```
+
 ### 2. クラスをインポートし、下記例の用に使用してください
 ```python
 from zaifbot.moving_average import get_sma
