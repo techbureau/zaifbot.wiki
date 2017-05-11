@@ -20,7 +20,7 @@ from zaifbot.modules.api.wrapper import BotPublicApi
 public_api = BotPublicApi()
 ```
 
-### メソッド一覧
+### メソッド
 
 #### last_price
 
@@ -45,4 +45,15 @@ from zaifbot.modules.api.wrapper import BotTradeApi
 trade_api = BotTradeApi(api_key, api_secret)
 ```
 
-### メソッド一覧
+### メソッド
+
+詳細についてはこちらを確認ください。 
+https://techbureau-api-document.readthedocs.io/ja/latest/trade/index.html
+
+### get_info
+### get_info
+### get_info
+### get_info
+### get_info
+### get_info
+
