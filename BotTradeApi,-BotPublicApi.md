@@ -154,7 +154,7 @@ public_api.currencies('btc')
 ```
 
 メソッドの詳細、そのほかのメソッドについては、  
-[こちら](https://techbureau-api-document.readthedocs.io/ja/latest/public/index.html)をご確認ください。
+[公開APIドキュメント](https://techbureau-api-document.readthedocs.io/ja/latest/public/index.html)をご確認ください。
 
 ## ZaifTradeApi
 
@@ -218,4 +218,4 @@ trade_api
 ```
 
 メソッドの詳細、そのほかのメソッドについては、  
-[こちら](https://techbureau-api-document.readthedocs.io/ja/latest/trade/index.html)をご確認ください。
+[トレードAPIドキュメント](https://techbureau-api-document.readthedocs.io/ja/latest/trade/index.html)をご確認ください。
