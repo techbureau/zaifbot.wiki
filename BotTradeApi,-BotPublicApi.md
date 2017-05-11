@@ -78,6 +78,8 @@ public_api.trades('btc_jpy')
 
 #### depth
 
+板情報を取得します。
+
 ```python
 public_api.depth('btc_jpy')
 # =>
@@ -106,6 +108,7 @@ public_api.depth('btc_jpy')
     ]
 }
 ```
+
 #### currency_pairs
 
 取引ペアの情報を取得します。
@@ -150,8 +153,9 @@ public_api.currencies('btc')
 public_api.currencies('btc')
 ```
 
-詳細についてはこちらを確認ください。  
-https://techbureau-api-document.readthedocs.io/ja/latest/trade/index.html
+メソッドの詳細、そのほかのメソッドについては、  
+[こちら](https://techbureau-api-document.readthedocs.io/ja/latest/public/index.html)をご確認ください。
+
 ## ZaifTradeApi
 
 アカウント情報の取得や、取引を行うためのクラスです。
@@ -212,5 +216,6 @@ trade_api
 ```python
 trade_api 
 ```
-詳細についてはこちらを確認ください。  
-https://techbureau-api-document.readthedocs.io/ja/latest/trade/index.html
+
+メソッドの詳細、そのほかのメソッドについては、  
+[こちら](https://techbureau-api-document.readthedocs.io/ja/latest/trade/index.html)をご確認ください。
