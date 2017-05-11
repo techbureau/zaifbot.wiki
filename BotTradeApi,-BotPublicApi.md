@@ -50,15 +50,15 @@ trade_api = BotTradeApi(api_key, api_secret)
 詳細についてはこちらを確認ください。 
 https://techbureau-api-document.readthedocs.io/ja/latest/trade/index.html
 
-### get_info
-### get_info2
-### get_personal_info
-### get_id_info
-### trade_history
-### active_orders
-### withdraw_history
-### deposit_history
-### withdraw
-### cancel_order
-### trade
-### get_header
+#### get_info
+#### get_info2
+#### get_personal_info
+#### get_id_info
+#### trade_history
+#### active_orders
+#### withdraw_history
+#### deposit_history
+#### withdraw
+#### cancel_order
+#### trade
+#### get_header
