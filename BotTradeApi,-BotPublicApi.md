@@ -148,7 +148,9 @@ public_api.currencies('btc')
 ]
 ```
 引数にallを指定した場合、全ての通貨の情報を取得します。
+
 #### everything
+
 ```python
 public_api.currencies('btc')
 ```
@@ -171,23 +173,23 @@ trade_api = BotTradeApi(api_key, api_secret)
 
 #### get_info
 ```python
-trade_api 
+trade_api.get_info()
 ```
 #### get_info2
 ```python
-trade_api 
+trade_api.get_info()
 ```
 #### get_personal_info
 ```python
-trade_api 
+trade_api.get_personal_info()
 ```
 #### get_id_info
 ```python
-trade_api 
+trade_api.get_id_info()
 ```
 #### trade_history
 ```python
-trade_api 
+trade_api.trade_history()
 ```
 #### active_orders
 ```python
