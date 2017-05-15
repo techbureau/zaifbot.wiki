@@ -3,8 +3,9 @@
 ```python
 currency_pair_infos = ZaifCurrencyPairs()
 print(currency_pair_infos['btc_jpy'])
-=>
+```
 
+```JavaScript
 {
     'is_token': False, 
     'item_unit_min': 0.0001, 
