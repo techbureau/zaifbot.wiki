@@ -18,7 +18,7 @@ get_current_last_price('btc_jpy')
 
 ### get_more_executable_price
 
-価格を取引ペアの入力単位量により丸めます。  
+価格を取引ペアの単位取引量により丸めます。  
 値を丸めることにより、価格変動による注文の実行漏れを防ぎやすくします。
 
 ```python
