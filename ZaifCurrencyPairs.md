@@ -5,6 +5,8 @@ currency_pair_infos = ZaifCurrencyPairs()
 print(currency_pair_infos['btc_jpy'])
 ```
 
+### 返り値
+
 ```JavaScript
 {
     'is_token': False, 
@@ -18,4 +20,14 @@ print(currency_pair_infos['btc_jpy'])
     'title': 'BTC/JPY', 
     'currency_pair': 'btc_jpy'
 }
+```
+
+ZaifCurrencyPairsオブジェクトは、初期化の際にPublicApiを通じて  
+すべての通貨ペアの情報を内部にキャッシュしており、  
+これにより余計なApiリクエストを削減することができます。
+
+通貨ペアの情報を取得するときは、辞書のようにアクセスします。
+
+```python
+currency_pair_infos['任意の通貨ペア']
 ```
