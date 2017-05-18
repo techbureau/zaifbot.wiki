@@ -1,20 +1,20 @@
 ## get_rsiメソッド
 
-## 使い方
+### 使い方
 
-### インポート
+#### インポート
 
 ```python
 from zaifbot.modules.indicators.rsi import get_rsi
 ```
 
-### 使用方法
+#### 使用方法
 
 ```python
 rsi = get_rsi('btc_jpy', period='1d', count=5, length=14, to_epoch_time=int(time.time())):
 ```
 
-### 引数
+#### 引数
 
 parameter    |required|description      |data type   | default
 :----------- |:------ |:--------------- |:---------- | :----------------
@@ -24,7 +24,7 @@ count        |No      |取得する件数       |numerical   |5
 to_epoch_time|No      |終了タイムスタンプ  |unix time   |取得時のカレントタイム
 length       |No      |RSI算出に使用する期間 |numerical   |14
 
-### 返り値
+#### 返り値
 
 ```JavaScript
 {
@@ -45,3 +45,5 @@ length       |No      |RSI算出に使用する期間 |numerical   |14
 }
 
 ```
+
+### RSIの算出ロジックについて
