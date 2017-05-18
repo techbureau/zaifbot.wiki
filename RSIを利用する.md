@@ -47,3 +47,12 @@ length       |No      |RSI算出に使用する期間 |numerical   |14
 ```
 
 ### RSIの算出ロジックについて
+
+### 一本目のRSIに関しては、
+
+```math
+\begin{eqnarray}
+4a &=& ((a+a)+a)+a \\
+&=& (a+a)+(a+a)
+\end{eqnarray}
+```
