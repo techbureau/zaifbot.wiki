@@ -1,4 +1,4 @@
-## get_rsiメソッド
+``## get_rsiメソッド
 
 ### 使い方
 
@@ -50,9 +50,10 @@ length       |No      |RSI算出に使用する期間 |numerical   |14
 
 ### 一本目のRSIに関しては、
 
-```math
+```maths
 \begin{eqnarray}
 4a &=& ((a+a)+a)+a \\
 &=& (a+a)+(a+a)
 \end{eqnarray}
 ```
+````
