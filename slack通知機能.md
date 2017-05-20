@@ -34,7 +34,7 @@ print(send_slack_message(token, channel_id, message, username))
 ### 返り値: dictionary
 
 * 成功時
-```
+```json
 {
     'ok': True,                        # 成功の場合True 
     'message': {                       # 送信した情報 
@@ -51,7 +51,7 @@ print(send_slack_message(token, channel_id, message, username))
 ```
 
 * 失敗時
-```
+```json
 {
     'ok': False,                      # 失敗の場合False 
     'error': 'invalid_auth'           # エラーメッセージ
