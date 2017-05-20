@@ -46,7 +46,7 @@ print(send_slack_message(token, channel_id, message, username))
        'bot_id': 'B5FQZ7M8T'
     },
     'ts': '1495287774.763324',        # タイムスタンプ 
-    'channel': 'D5FT32RBL'　　　　　　　 # cahnnel
+    'channel': 'D5FT32RBL'　　　　　　　 # channel
 }
 ```
 
