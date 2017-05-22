@@ -34,7 +34,7 @@ print(send_slack_message(token, channel_id, message, username))
 * 成功時
 ```javascript
 { 
-    'success': 1,                         # 成功の場合1 
+    'success': 1,                         # 成功の場合 1 
     'return': {
         'bot_id': 'B5FQZ7M8T', 
         'ts': '1495482456.417935',        # タイムスタンプ
@@ -48,7 +48,7 @@ print(send_slack_message(token, channel_id, message, username))
 * 失敗時
 ```javascript
 {
-    'success': 0,                     # 失敗の場合0
+    'success': 0,                     # 失敗の場合 0
     'error': 'invalid_auth'           # エラーメッセージ
 }
 ```
