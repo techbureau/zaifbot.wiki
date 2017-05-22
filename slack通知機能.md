@@ -24,36 +24,31 @@ channel_id = '@ユーザ名'
 message = '送信したいメッセージ'
 username = 'ボット名'
 print(send_slack_message(token, channel_id, message, username))
->>>{'ok': True, 
-    'message': {
-       'subtype': 'bot_message', 'ts': '1495287774.763324', 'username': 'ボット名', 'type': 'message', 'text': '送信したいメッセージ', 'bot_id': 'B5FQZ7M8T'},
-    'ts': '1495287774.763324', 
-    'channel': 'D5FT32RBL'}
+>>>{ 'success': 1, 
+     'return': {'bot_id': 'B5FQZ7M8T', 'ts': '1495482456.417935', 'text': '送信したいメッセージ', 'username': 'ボット名', 'subtype': 'bot_message', 'type': 'message'}
+}
 ```
 
 ### 返り値: dictionary
 
 * 成功時
 ```javascript
-{
-    'ok': True,                        # 成功の場合True 
-    'message': {                       # 送信した情報 
-       'subtype': 'bot_message',
-       'ts': '1495287774.763324',      # タイムスタンプ
-       'username': 'ボット名',          # channel名 or @{ユーザ名}
-       'type': 'message',             
-       'text': '送信したいメッセージ',    # 送信したメッセージ
-       'bot_id': 'B5FQZ7M8T'
-    },
-    'ts': '1495287774.763324',        # タイムスタンプ 
-    'channel': 'D5FT32RBL'　　　　　　　 # channel
+{ 
+    'success': 1,                         # 成功の場合1 
+    'return': {
+        'bot_id': 'B5FQZ7M8T', 
+        'ts': '1495482456.417935',        # タイムスタンプ
+        'text': '送信したいメッセージ',      # 送信したメッセージ
+        'username': 'ボット名',            # channel名 or @{ユーザ名}
+        'subtype': 'bot_message', 
+        'type': 'message'
 }
 ```
 
 * 失敗時
 ```javascript
 {
-    'ok': False,                      # 失敗の場合False 
+    'success': 0,                     # 失敗の場合0
     'error': 'invalid_auth'           # エラーメッセージ
 }
 ```
