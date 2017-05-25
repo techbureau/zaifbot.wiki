@@ -11,7 +11,7 @@ channel_id   |Yes     |channel名 or @{ユーザ名}|string |なし
 message      |Yes     |送信したいメッセージ|string      |なし
 username     |Yes     |Bot名            |string      |なし
 
-* 書きのページを参考にAPIトークンを取得してください。
+* 下記のページを参考にAPIトークンを取得してください。
 https://get.slack.help/hc/ja/articles/215770388-API-%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%AE%E7%94%9F%E6%88%90%E3%81%A8%E5%86%8D%E7%94%9F%E6%88%90
 
 ### 使い方:
@@ -42,6 +42,7 @@ print(send_slack_message(token, channel_id, message, username))
         'username': 'ボット名',            # channel名 or @{ユーザ名}
         'subtype': 'bot_message', 
         'type': 'message'
+    }
 }
 ```
 
