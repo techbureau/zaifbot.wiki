@@ -9,6 +9,7 @@
 #### [[RSIの取得|RSIの取得]]
 
 ### ユーティリティ
+#### [[BotTradeApi, BotPublicApiBotTradeApi, BotPublicApi]]
 #### [[slack通知機能|slack通知機能]]
 #### [[取扱単位丸め|取扱単位丸め]]
 #### [[数値の端数処理|数値の端数処理]]
