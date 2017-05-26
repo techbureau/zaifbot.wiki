@@ -1,12 +1,13 @@
 *zaifbotはPython3で書かれています、python2には非対応です。  
 ### 1. pipコマンドを実行し、モジュールをダウンロードして下さい。
 ```shell
-$ pip install zaifbot
+$ source venv/bin/activate
+$ (venv)pip install zaifbot
 ```
 
 #### データベースの初期化
 ```shell
-$ init_database
+$ (venv)init_database
 ```
 
 ### 2. クラスをインポートし、下記例の用に使用してください
