@@ -17,7 +17,7 @@ https://get.slack.help/hc/ja/articles/215770388-API-%E3%83%88%E3%83%BC%E3%82%AF%
 ### 使い方:
 クラスをインポートし、下記例の様に使用してください
 ```python
-from zaifbot.bot_common.slack_notifier import send_slack_message
+from zaifbot.modules.utils import send_slack_message
 
 token = 'APIトークン'
 channel_id = '@ユーザ名'
