@@ -12,5 +12,5 @@ $ source ./venv/bin/activate    #アクティベート
 
 ## 3. 環境構築
 ```shell
-$  python zaifbot/setup,py develop
+$  python zaifbot/setup.py develop
 ```
