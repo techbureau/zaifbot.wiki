@@ -168,6 +168,18 @@ public_api.currencies('btc')
 from zaifbot.modules.api.wrapper import BotTradeApi
 trade_api = BotTradeApi(api_key, api_secret)
 ```
+※preset_keysメソッドを使って事前にkeyを設定することが可能です。
+
+```python
+from zaifbot.bot_common import preset_keys
+from zaifbot.modules.api.wrapper import BotTradeApi
+
+preset_keys(key, secret)
+# プロセス起動中のみ環境変数にkeyが保存されます。
+
+trade_api = BotTradeApi()
+# keyを指定しなくても初期化されます。
+```
 
 ### メソッド
 
