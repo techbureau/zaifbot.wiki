@@ -14,3 +14,7 @@ ZaifBotはアルゴリズムトレード用のフレームワークです。
 * [[サンプルアプリ|サンプルアプリ]]
 * [[Bug reports|Bug reports]]
 * [[Contributing|Contributing]]
+
+β版なので、機能がまだまだの所もありますが、  
+もしそう思われたのなら、issueにて機能要望を出していただけるか、  
+PullRequestを送っていただけると大変ありがたいです。
