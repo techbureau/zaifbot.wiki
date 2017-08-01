@@ -14,6 +14,7 @@ ZaifBotはアルゴリズムトレード用のフレームワークです。
 * [[チュートリアル3|チュートリアル3]]
 * [[モジュール・クラス一覧|モジュール・クラス一覧]]
 * [[サンプルアプリ|サンプルアプリ]]
+* [[ZaifBot使用時の注意点|ZaifBot使用時の注意点]]
 * [[Bug reports|Bug reports]]
 * [[Contributing|Contributing]]
 
