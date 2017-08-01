@@ -1,10 +1,8 @@
-**[Code][Code] / [Issue][Issue] / [Wiki][Wiki] / [Zaif Exchange][Zaif] / [News][News] /**
-
-<a href="https://twitter.com/zaifdotjp" class="twitter-follow-button" data-show-count="false">Follow @zaifdotjp</a> <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0],p=/^http:/.test(d.location)?'http':'https';if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src=p+'://platform.twitter.com/widgets.js';fjs.parentNode.insertBefore(js,fjs);}}(document, 'script', 'twitter-wjs');</script> 
-
+**[Code][Code] / [Issue][Issue] / [Wiki][Wiki] / [Zaif Exchange][Zaif] / [News][News] / [Twitter][Twitter]**
 
 [Code]: https://github.com/techbureau/zaifbot
 [Issue]: https://github.com/techbureau/zaifbot/issues
 [Wiki]: https://github.com/techbureau/zaifbot/wiki
 [Zaif]: https://zaif.jp/
 [News]: https://corp.zaif.jp/
+[Twitter]: https://twitter.com/zaifdotjp
