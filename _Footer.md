@@ -1,4 +1,4 @@
-**[Code][Code] / [Issue][Issue] / [Wiki][Wiki] / [Zaif Exchange][Zaif] / [News][News] / [Twitter][Twitter]**
+[Code][Code] / [Issue][Issue] / [Wiki][Wiki] / [Zaif Exchange][Zaif] / [News][News] / [Twitter][Twitter]
 
 [Code]: https://github.com/techbureau/zaifbot
 [Issue]: https://github.com/techbureau/zaifbot/issues
