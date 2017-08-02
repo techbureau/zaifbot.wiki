@@ -1,1 +1,3 @@
-[Create new bug report](https://github.com/techbureau/zaifbot/issues/new?title=[Bug]&labels=bug&body=%23%23%23%23+Summary+%0A%0A%23%23%23%23+Your+Environment+%0A%0A%23%23%23%23+Steps+to+reproduce+the+issue+%0A%0A%23%23%23%23+What%27s+the+expected+result%3F+%0A%0A%23%23%23%23+What%27s+the+actual+result%3F+%0A%0A%23%23%23%23+Solution+%0A%0A<!--+If+you+have+-!>)
+Valuable Bug reports are welcome.Please fill in the issue format below
+
+[**Create new bug report**](https://github.com/techbureau/zaifbot/issues/new?title=[Bug]&labels=bug&body=%23%23%23%23+Summary+%0A%0A%23%23%23%23+Your+Environment+%0A%0A%23%23%23%23+Steps+to+reproduce+the+issue+%0A%0A%23%23%23%23+What%27s+the+expected+result%3F+%0A%0A%23%23%23%23+What%27s+the+actual+result%3F+%0A%0A%23%23%23%23+Solution+%0A%0A<!--+If+you+have+-!>)
