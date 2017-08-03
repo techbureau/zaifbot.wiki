@@ -8,6 +8,10 @@ macdを表現するクラスです
 macd = MACD(currency_pair='btc_jpy', period='1d', short=12, long=26, signal=9)
 ```
 
+short: 短期の移動平均線  
+long: 長期の移動平均線  
+signal: シグナル
+
 ### request_dataメソッド
 
 ```python
