@@ -14,6 +14,14 @@
 
 * [[モジュール・クラス一覧|モジュール・クラス一覧]]
 
+#### トレード用ツール
+
+* [[Strategy|Strategy]]
+* [[Entry|Entry]]
+* [[Exit|Exit]]
+* [[tools|tools]]
+* [[インジケータ一覧|インジケータ一覧]]
+
 ## for developers
 
 * [[Contributing|Contributing]]
