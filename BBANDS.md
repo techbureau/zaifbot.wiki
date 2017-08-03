@@ -6,11 +6,11 @@
 
 ##### 初期化
 
-通貨ペアとピリオドを指定してください。
+通貨ペアとピリオド、ボリンジャーバンド算出のための期間を指定してください。
 
 ```python
 from zaifbot.indicators import BBANDS
-bands = BBANDS(currency_pair='btc_jpy', period='1d')
+bands = BBANDS(currency_pair='btc_jpy', period='1d', length=25)
 ```
 
 ##### request_dataメソッド
