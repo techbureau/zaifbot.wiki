@@ -4,10 +4,10 @@ SMAを表現するクラスです。
 
 ### 初期化
 
-通貨ペア、ピリオドを指定します。
+通貨ペア、ピリオド、MA算出に使用する期間を指定します。
 
 ```python
-sma = SMA(currency_pair='btc_jpy', period='1d')
+sma = SMA(currency_pair='btc_jpy', period='1d', length=25)
 ```
 
 ### 使い方
