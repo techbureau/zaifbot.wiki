@@ -14,7 +14,7 @@
 
 * [[モジュール・クラス一覧|モジュール・クラス一覧]]
 
-#### トレード用ツール
+#### :bar_chart:トレード用ツール
 
 * [[Strategy|Strategy]]
 * [[Entry|Entry]]
@@ -22,7 +22,7 @@
 * [[tools|tools]]
 * [[インジケータ一覧|インジケータ一覧]]
 
-## for developers
+## :computer: for developers
 
 * [[Contributing|Contributing]]
 * [[Bug reports|Bug reports]]
