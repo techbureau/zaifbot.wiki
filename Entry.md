@@ -32,6 +32,6 @@ can_entryがTrueを返す時に、`Strategy`クラスがエントリーを実行
 
 * currency_pair => 取引対象の通貨ペア
 * amount => 取引量
-* action => `'bid(買い)'`　or `'ask'(売り)`　かのどちらかです。
+* action => `'bid(買い)'`　or `'ask'(売り)`　かのどちらか
 
 です。
