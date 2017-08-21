@@ -14,6 +14,7 @@
 
 #### :bar_chart:トレード用ツール
 
+* [[zaifbot|zaifbot]]
 * [[Strategy|Strategy]]
 * [[Entry|Entry]]
 * [[Exit|Exit]]
