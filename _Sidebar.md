@@ -21,6 +21,7 @@
 * [[tools|tools]]
 * [[インジケータ一覧|インジケータ一覧]]
 * [[webapi|webapi]]
+* [[トレード結果の分析|トレード結果の分析]]
 
 ## :computer: for developers
 
