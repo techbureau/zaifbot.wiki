@@ -4,7 +4,9 @@ ZaifBotはアルゴリズムトレード用のフレームワークです。
 [Zaif Exchange](https://zaif.jp/)に対して自動売買するための機能を提供しています。
 
 ※ テックビューロ非公式ライブラリですので、自己責任でのご利用をお願いします。  
-**[v0.0.7バグリスト](https://github.com/techbureau/zaifbot/issues/220)**
+
+* **[v0.0.7バグリスト](https://github.com/techbureau/zaifbot/issues/220)**  
+* **[自由欄](https://github.com/techbureau/zaifbot/issues/222)**
 
 ## Contents
 
